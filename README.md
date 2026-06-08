@@ -1,2 +1,2 @@
 # C-Scripts
-Miscellaneous  scripts in C code 
+Miscellaneous C scripts
